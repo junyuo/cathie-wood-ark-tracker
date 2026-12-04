@@ -1,576 +1,563 @@
 {
   "rows": [
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "TESLA INC",
       "ticker": "TSLA",
       "cusip": "88160R101",
-      "shares": "1,778,390",
-      "market value ($)": "$755,086,610.10",
-      "weight (%)": "12.92%",
+      "shares": "1,773,830",
+      "market value ($)": "$753,452,030.80",
+      "weight (%)": "12.98%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794632+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945097+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "SPACE EXPLORATION TECHN-CL A",
       "ticker": "SPCX",
       "cusip": "84615Q103",
-      "shares": "3,709,701",
-      "market value ($)": "$518,875,878.87",
-      "weight (%)": "8.88%",
+      "shares": "3,700,185",
+      "market value ($)": "$513,363,666.90",
+      "weight (%)": "8.84%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794662+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945113+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "TEMPUS AI INC-CL A",
       "ticker": "TEM",
       "cusip": "88023B103",
-      "shares": "4,829,810",
-      "market value ($)": "$304,954,203.40",
-      "weight (%)": "5.22%",
+      "shares": "4,817,418",
+      "market value ($)": "$308,844,667.98",
+      "weight (%)": "5.32%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794671+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945117+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "OPENAI GROUP PBC SERIES C",
       "ticker": "",
       "cusip": "PPOPENAIC",
       "shares": "254,476",
       "market value ($)": "$252,456,045.85",
-      "weight (%)": "4.32%",
+      "weight (%)": "4.35%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794678+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945121+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKK",
-      "company": "CIRCLE INTERNET GROUP INC",
-      "ticker": "CRCL",
-      "cusip": "172573107",
-      "shares": "4,045,618",
-      "market value ($)": "$203,858,691.02",
-      "weight (%)": "3.49%",
-      "_fund": "ARKK",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794685+00:00"
-    },
-    {
-      "date": "12/03/2026",
-      "fund": "ARKK",
-      "company": "TWIST BIOSCIENCE CORP",
-      "ticker": "TWST",
-      "cusip": "90184D100",
-      "shares": "1,684,061",
-      "market value ($)": "$198,971,807.15",
-      "weight (%)": "3.41%",
-      "_fund": "ARKK",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794692+00:00"
-    },
-    {
-      "date": "12/03/2026",
-      "fund": "ARKK",
-      "company": "SHOPIFY INC - CLASS A",
-      "ticker": "SHOP",
-      "cusip": "82509L107",
-      "shares": "1,309,607",
-      "market value ($)": "$186,697,573.92",
-      "weight (%)": "3.20%",
-      "_fund": "ARKK",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794699+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "ANTHROPIC PBC-CL A",
       "ticker": "",
       "cusip": "03703U107",
-      "shares": "1,661,264",
-      "market value ($)": "$185,696,089.92",
-      "weight (%)": "3.18%",
+      "shares": "1,657,004",
+      "market value ($)": "$200,563,764.16",
+      "weight (%)": "3.45%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794711+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945124+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKK",
+      "company": "TWIST BIOSCIENCE CORP",
+      "ticker": "TWST",
+      "cusip": "90184D100",
+      "shares": "1,679,741",
+      "market value ($)": "$198,511,791.38",
+      "weight (%)": "3.42%",
+      "_fund": "ARKK",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:40.945127+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKK",
+      "company": "CIRCLE INTERNET GROUP INC",
+      "ticker": "CRCL",
+      "cusip": "172573107",
+      "shares": "4,289,926",
+      "market value ($)": "$195,663,524.86",
+      "weight (%)": "3.37%",
+      "_fund": "ARKK",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:40.945129+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKK",
+      "company": "SHOPIFY INC - CLASS A",
+      "ticker": "SHOP",
+      "cusip": "82509L107",
+      "shares": "1,306,247",
+      "market value ($)": "$184,076,327.24",
+      "weight (%)": "3.17%",
+      "_fund": "ARKK",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:40.945133+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "COINBASE GLOBAL INC -CLASS A",
       "ticker": "COIN",
       "cusip": "19260Q107",
-      "shares": "1,708,040",
-      "market value ($)": "$184,639,124.00",
-      "weight (%)": "3.16%",
+      "shares": "1,823,464",
+      "market value ($)": "$177,568,924.32",
+      "weight (%)": "3.06%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794738+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945136+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "CEREBRAS SYSTEMS INC - A",
       "ticker": "CBRS",
       "cusip": "15675D103",
-      "shares": "1,322,235",
-      "market value ($)": "$161,696,118.15",
-      "weight (%)": "2.77%",
+      "shares": "1,318,843",
+      "market value ($)": "$168,851,469.29",
+      "weight (%)": "2.91%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794747+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945138+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKK",
-      "company": "PALANTIR TECHNOLOGIES INC-A",
-      "ticker": "PLTR",
-      "cusip": "69608A108",
-      "shares": "880,979",
-      "market value ($)": "$161,959,179.36",
-      "weight (%)": "2.77%",
-      "_fund": "ARKK",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794754+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "BLOCK INC",
       "ticker": "XYZ",
       "cusip": "852234103",
-      "shares": "2,020,284",
-      "market value ($)": "$161,238,866.04",
-      "weight (%)": "2.76%",
+      "shares": "2,015,104",
+      "market value ($)": "$157,419,924.48",
+      "weight (%)": "2.71%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794761+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945141+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKK",
-      "company": "ROBINHOOD MARKETS INC - A",
-      "ticker": "HOOD",
-      "cusip": "770700102",
-      "shares": "2,088,210",
-      "market value ($)": "$157,492,798.20",
-      "weight (%)": "2.70%",
-      "_fund": "ARKK",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794768+00:00"
-    },
-    {
-      "date": "12/03/2026",
-      "fund": "ARKK",
-      "company": "CRISPR THERAPEUTICS AG",
-      "ticker": "CRSP",
-      "cusip": "H17182108",
-      "shares": "3,170,858",
-      "market value ($)": "$148,840,074.52",
-      "weight (%)": "2.55%",
-      "_fund": "ARKK",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794774+00:00"
-    },
-    {
-      "date": "12/03/2026",
-      "fund": "ARKK",
-      "company": "INTELLIA THERAPEUTICS INC",
-      "ticker": "NTLA",
-      "cusip": "45826J105",
-      "shares": "12,942,406",
-      "market value ($)": "$148,772,956.97",
-      "weight (%)": "2.55%",
-      "_fund": "ARKK",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794781+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "COREWEAVE INC-CL A",
       "ticker": "CRWV",
       "cusip": "21873S108",
-      "shares": "2,848,362",
-      "market value ($)": "$148,428,143.82",
-      "weight (%)": "2.54%",
+      "shares": "2,841,054",
+      "market value ($)": "$155,178,369.48",
+      "weight (%)": "2.67%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794787+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945143+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
-      "company": "10X GENOMICS INC-CLASS A",
-      "ticker": "TXG",
-      "cusip": "88025U109",
-      "shares": "2,357,532",
-      "market value ($)": "$146,449,887.84",
-      "weight (%)": "2.51%",
+      "company": "PALANTIR TECHNOLOGIES INC-A",
+      "ticker": "PLTR",
+      "cusip": "69608A108",
+      "shares": "846,801",
+      "market value ($)": "$153,923,017.77",
+      "weight (%)": "2.65%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794793+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945145+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKK",
+      "company": "ROBINHOOD MARKETS INC - A",
+      "ticker": "HOOD",
+      "cusip": "770700102",
+      "shares": "2,082,854",
+      "market value ($)": "$152,464,912.80",
+      "weight (%)": "2.63%",
+      "_fund": "ARKK",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:40.945148+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKK",
+      "company": "CRISPR THERAPEUTICS AG",
+      "ticker": "CRSP",
+      "cusip": "H17182108",
+      "shares": "3,162,726",
+      "market value ($)": "$149,502,058.02",
+      "weight (%)": "2.57%",
+      "_fund": "ARKK",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:40.945150+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKK",
+      "company": "INTELLIA THERAPEUTICS INC",
+      "ticker": "NTLA",
+      "cusip": "45826J105",
+      "shares": "12,875,998",
+      "market value ($)": "$148,331,496.96",
+      "weight (%)": "2.55%",
+      "_fund": "ARKK",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:40.945153+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "AMAZON.COM INC",
       "ticker": "AMZN",
       "cusip": "023135106",
-      "shares": "552,005",
-      "market value ($)": "$144,884,752.35",
-      "weight (%)": "2.48%",
+      "shares": "550,589",
+      "market value ($)": "$142,481,421.42",
+      "weight (%)": "2.45%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794802+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945155+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
-      "company": "NVIDIA CORP",
-      "ticker": "NVDA",
-      "cusip": "67066G104",
-      "shares": "901,559",
-      "market value ($)": "$136,784,531.48",
-      "weight (%)": "2.34%",
+      "company": "10X GENOMICS INC-CLASS A",
+      "ticker": "TXG",
+      "cusip": "88025U109",
+      "shares": "2,351,484",
+      "market value ($)": "$140,360,079.96",
+      "weight (%)": "2.42%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794808+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945159+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "ADVANCED MICRO DEVICES",
       "ticker": "AMD",
       "cusip": "007903107",
-      "shares": "284,016",
-      "market value ($)": "$130,008,324.00",
-      "weight (%)": "2.22%",
+      "shares": "283,288",
+      "market value ($)": "$138,932,933.84",
+      "weight (%)": "2.39%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794814+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945161+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKK",
+      "company": "NVIDIA CORP",
+      "ticker": "NVDA",
+      "cusip": "67066G104",
+      "shares": "899,247",
+      "market value ($)": "$135,399,620.79",
+      "weight (%)": "2.33%",
+      "_fund": "ARKK",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:40.945163+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "META PLATFORMS INC-CLASS A",
       "ticker": "META",
       "cusip": "30303M102",
-      "shares": "201,130",
-      "market value ($)": "$129,990,319.00",
-      "weight (%)": "2.22%",
+      "shares": "200,614",
+      "market value ($)": "$125,887,291.14",
+      "weight (%)": "2.17%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794821+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945166+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "BEAM THERAPEUTICS INC",
       "ticker": "BEAM",
       "cusip": "07373V105",
-      "shares": "3,721,242",
-      "market value ($)": "$103,376,102.76",
-      "weight (%)": "1.77%",
+      "shares": "3,711,698",
+      "market value ($)": "$105,820,509.98",
+      "weight (%)": "1.82%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794827+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945168+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "ROCKET LAB CORP",
       "ticker": "RKLB",
       "cusip": "773121108",
-      "shares": "1,710,236",
-      "market value ($)": "$100,151,420.16",
-      "weight (%)": "1.71%",
+      "shares": "1,705,848",
+      "market value ($)": "$102,572,640.24",
+      "weight (%)": "1.77%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794834+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945170+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "KALSHI INC.",
       "ticker": "",
       "cusip": "PPKALSHIC",
       "shares": "90,024",
       "market value ($)": "$95,999,805.72",
-      "weight (%)": "1.64%",
+      "weight (%)": "1.65%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794840+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945173+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "CLOUDFLARE INC - CLASS A",
       "ticker": "NET",
       "cusip": "18915M107",
-      "shares": "241,691",
-      "market value ($)": "$79,753,196.18",
-      "weight (%)": "1.36%",
-      "_fund": "ARKK",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794846+00:00"
-    },
-    {
-      "date": "12/03/2026",
-      "fund": "ARKK",
-      "company": "BITMINE IMMERSION TECHNOLOGI",
-      "ticker": "BMNR",
-      "cusip": "09175A206",
-      "shares": "5,200,586",
-      "market value ($)": "$73,016,227.44",
+      "shares": "194,912",
+      "market value ($)": "$72,828,868.80",
       "weight (%)": "1.25%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794852+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945175+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "ALPHABET INC-CL C",
       "ticker": "GOOG",
       "cusip": "02079K107",
-      "shares": "250,644",
-      "market value ($)": "$72,308,287.56",
+      "shares": "250,004",
+      "market value ($)": "$71,936,150.96",
       "weight (%)": "1.24%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794859+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945177+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
-      "company": "BULLISH",
-      "ticker": "BLSH",
-      "cusip": "G16910120",
-      "shares": "3,517,311",
-      "market value ($)": "$69,994,488.90",
-      "weight (%)": "1.20%",
-      "_fund": "ARKK",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794867+00:00"
-    },
-    {
-      "date": "12/03/2026",
-      "fund": "ARKK",
-      "company": "NATERA INC",
-      "ticker": "NTRA",
-      "cusip": "632307104",
-      "shares": "212,675",
-      "market value ($)": "$69,008,784.00",
+      "company": "BITMINE IMMERSION TECHNOLOGI",
+      "ticker": "BMNR",
+      "cusip": "09175A206",
+      "shares": "5,187,246",
+      "market value ($)": "$68,316,029.82",
       "weight (%)": "1.18%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794874+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945180+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "GENEDX HOLDINGS CORP",
       "ticker": "WGS",
       "cusip": "81663L200",
-      "shares": "1,087,092",
-      "market value ($)": "$68,378,086.80",
+      "shares": "1,084,304",
+      "market value ($)": "$67,899,116.48",
       "weight (%)": "1.17%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794881+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945183+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "ARK ACTIVE AUTOCALL INC ETF",
       "ticker": "ARKY",
       "cusip": "00214Q724",
-      "shares": "3,586,740",
-      "market value ($)": "$66,892,701.00",
+      "shares": "3,568,340",
+      "market value ($)": "$66,371,124.00",
       "weight (%)": "1.14%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794888+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945186+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "BWX TECHNOLOGIES INC",
       "ticker": "BWXT",
       "cusip": "05605H100",
-      "shares": "503,832",
-      "market value ($)": "$63,830,476.08",
-      "weight (%)": "1.09%",
+      "shares": "502,540",
+      "market value ($)": "$66,320,203.80",
+      "weight (%)": "1.14%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794895+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945188+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKK",
+      "company": "NATERA INC",
+      "ticker": "NTRA",
+      "cusip": "632307104",
+      "shares": "212,131",
+      "market value ($)": "$64,653,286.18",
+      "weight (%)": "1.11%",
+      "_fund": "ARKK",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:40.945190+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "RECURSION PHARMACEUTICALS-A",
       "ticker": "RXRX",
       "cusip": "75629V104",
-      "shares": "17,984,033",
-      "market value ($)": "$61,865,073.52",
-      "weight (%)": "1.06%",
+      "shares": "17,937,893",
+      "market value ($)": "$62,603,246.57",
+      "weight (%)": "1.08%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794902+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945193+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "ARCHER AVIATION INC-A",
       "ticker": "ACHR",
       "cusip": "03945R102",
-      "shares": "17,361,045",
-      "market value ($)": "$60,937,267.95",
-      "weight (%)": "1.04%",
+      "shares": "17,316,501",
+      "market value ($)": "$61,473,578.55",
+      "weight (%)": "1.06%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794908+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945195+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "KRATOS DEFENSE & SECURITY",
       "ticker": "KTOS",
       "cusip": "50077B207",
-      "shares": "1,919,546",
-      "market value ($)": "$60,139,376.18",
-      "weight (%)": "1.03%",
+      "shares": "1,914,622",
+      "market value ($)": "$61,555,097.30",
+      "weight (%)": "1.06%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794915+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945198+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
-      "company": "VERACYTE INC",
-      "ticker": "VCYT",
-      "cusip": "92337F107",
-      "shares": "1,893,733",
-      "market value ($)": "$58,194,415.09",
-      "weight (%)": "1.00%",
+      "company": "BULLISH",
+      "ticker": "BLSH",
+      "cusip": "G16910120",
+      "shares": "3,508,287",
+      "market value ($)": "$60,974,028.06",
+      "weight (%)": "1.05%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794971+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945201+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "TAIWAN SEMICONDUCTOR-SP ADR",
       "ticker": "TSM",
       "cusip": "874039100",
-      "shares": "154,653",
-      "market value ($)": "$57,315,948.33",
-      "weight (%)": "0.98%",
+      "shares": "154,257",
+      "market value ($)": "$58,008,344.85",
+      "weight (%)": "1.00%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794980+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945203+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKK",
+      "company": "VERACYTE INC",
+      "ticker": "VCYT",
+      "cusip": "92337F107",
+      "shares": "1,888,877",
+      "market value ($)": "$57,894,080.05",
+      "weight (%)": "1.00%",
+      "_fund": "ARKK",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:40.945205+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "X-ENERGY INC",
       "ticker": "XE",
       "cusip": "98386P102",
-      "shares": "4,892,363",
-      "market value ($)": "$46,134,983.09",
+      "shares": "4,879,811",
+      "market value ($)": "$45,821,425.29",
       "weight (%)": "0.79%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794986+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945207+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "SOFI TECHNOLOGIES INC",
       "ticker": "SOFI",
       "cusip": "83406F102",
-      "shares": "2,590,759",
-      "market value ($)": "$35,700,659.02",
-      "weight (%)": "0.61%",
+      "shares": "2,584,115",
+      "market value ($)": "$34,833,870.20",
+      "weight (%)": "0.60%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.794993+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945210+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "PACIFIC BIOSCIENCES OF CALIF",
       "ticker": "PACB",
       "cusip": "69404D108",
-      "shares": "7,658,872",
-      "market value ($)": "$13,096,671.12",
-      "weight (%)": "0.22%",
+      "shares": "7,639,224",
+      "market value ($)": "$13,445,034.24",
+      "weight (%)": "0.23%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.795000+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945212+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "CERUS CORP",
       "ticker": "CERS",
       "cusip": "157085101",
-      "shares": "4,672,408",
-      "market value ($)": "$10,419,469.84",
+      "shares": "4,660,420",
+      "market value ($)": "$10,532,549.20",
       "weight (%)": "0.18%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.795006+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945214+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "GOLDMAN FS TRSY OBLIG INST 468",
       "ticker": "",
       "cusip": "X9USDGSFT",
-      "shares": "8,507,888",
-      "market value ($)": "$8,507,887.67",
-      "weight (%)": "0.15%",
+      "shares": "3,101,829",
+      "market value ($)": "$3,101,829.39",
+      "weight (%)": "0.05%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.795012+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945217+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKK",
       "company": "BRERA HOLDINGS PLC WTS",
       "ticker": "",
       "cusip": "BREADUMMY",
       "shares": "431,626",
-      "market value ($)": "$457,523.24",
+      "market value ($)": "$401,411.90",
       "weight (%)": "0.01%",
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.795018+00:00"
-    },
-    {
-      "date": "12/03/2026",
-      "fund": "ARKK",
-      "company": "ILLUMINA INC",
-      "ticker": "ILMN",
-      "cusip": "452327109",
-      "shares": "183",
-      "market value ($)": "$39,441.99",
-      "weight (%)": "0.00%",
-      "_fund": "ARKK",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.795024+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945219+00:00"
     },
     {
       "date": "Investors should carefully consider the investment objectives and risks as well as charges and expenses of an ARK ETF before investing. This and other information are contained in the ARK ETFs' prospectuses, which may be obtained on ark-funds.com. The prospectus should be read carefully before investing. An investment in an ARK ETF is subject to risks and you can lose money on your investment in an ARK ETF. There can be no assurance that the ARK ETFs will achieve their investment objectives. The ARK ETFs\u2019 portfolios are more volatile than broad market averages. The ARK ETFs also have specific risks, which are described in the ARK ETFs' prospectuses.Shares of the ARK ETFs may be bought or sold throughout the day at their market price on the exchange on which they are listed. The market price of an ARK ETF's shares may be at, above, or below the ARK ETF\u2019s net asset value (\"NAV\") and will fluctuate with changes in the NAV as well as supply and demand in the market for the shares. The market price of ARK ETF shares may differ significantly from their NAV during periods of market volatility. Shares of the ARK ETFs may only be redeemed directly with the ARK ETFs at NAV by Authorized Participants, in very large creation units. There can be no guarantee that an active trading market for ARK ETF shares will develop or be maintained, or that their listing will continue or remain unchanged. Buying or selling ARK ETF shares on an exchange may require the payment of brokerage commissions, and frequent trading may incur brokerage costs that detract significantly from investment returns. Not FDIC Insured \u2013 No Bank Guarantee \u2013 May Lose ValueAll statements made regarding companies, securities, or other financial information are strictly beliefs and points of view held by ARK Investment Management LLC and/or ARK ETF Trust and are not endorsements by ARK of any company or security or recommendations by ARK to buy, sell or hold any security. Holdings are subject to change without notice.Foreside Fund Services, LLC, distributor.\u00a9 2026. ARK ETF Trust. No part of this material may be reproduced in any form or referred to in any other publication without written permission.",
@@ -583,7 +570,7 @@
       "weight (%)": null,
       "_fund": "ARKK",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.795057+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.945234+00:00"
     },
     {
       "date": "10/06/2026",
@@ -596,7 +583,7 @@
       "weight (%)": "7.51%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.809994+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982769+00:00"
     },
     {
       "date": "10/06/2026",
@@ -609,7 +596,7 @@
       "weight (%)": "4.94%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810013+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982778+00:00"
     },
     {
       "date": "10/06/2026",
@@ -622,7 +609,7 @@
       "weight (%)": "4.39%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810021+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982782+00:00"
     },
     {
       "date": "10/06/2026",
@@ -635,7 +622,7 @@
       "weight (%)": "4.38%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810032+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982786+00:00"
     },
     {
       "date": "10/06/2026",
@@ -648,7 +635,7 @@
       "weight (%)": "4.26%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810044+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982790+00:00"
     },
     {
       "date": "10/06/2026",
@@ -661,7 +648,7 @@
       "weight (%)": "4.22%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810051+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982793+00:00"
     },
     {
       "date": "10/06/2026",
@@ -674,7 +661,7 @@
       "weight (%)": "4.09%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810057+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982797+00:00"
     },
     {
       "date": "10/06/2026",
@@ -687,7 +674,7 @@
       "weight (%)": "3.84%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810063+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982800+00:00"
     },
     {
       "date": "10/06/2026",
@@ -700,7 +687,7 @@
       "weight (%)": "3.75%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810069+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982804+00:00"
     },
     {
       "date": "10/06/2026",
@@ -713,7 +700,7 @@
       "weight (%)": "3.73%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810076+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982808+00:00"
     },
     {
       "date": "10/06/2026",
@@ -726,7 +713,7 @@
       "weight (%)": "3.41%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810083+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982812+00:00"
     },
     {
       "date": "10/06/2026",
@@ -739,7 +726,7 @@
       "weight (%)": "3.35%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810090+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982816+00:00"
     },
     {
       "date": "10/06/2026",
@@ -752,7 +739,7 @@
       "weight (%)": "3.24%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810101+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982819+00:00"
     },
     {
       "date": "10/06/2026",
@@ -765,7 +752,7 @@
       "weight (%)": "3.10%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810109+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982824+00:00"
     },
     {
       "date": "10/06/2026",
@@ -778,7 +765,7 @@
       "weight (%)": "2.67%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810115+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982827+00:00"
     },
     {
       "date": "10/06/2026",
@@ -791,7 +778,7 @@
       "weight (%)": "2.59%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810122+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982831+00:00"
     },
     {
       "date": "10/06/2026",
@@ -804,7 +791,7 @@
       "weight (%)": "2.58%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810129+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982834+00:00"
     },
     {
       "date": "10/06/2026",
@@ -817,7 +804,7 @@
       "weight (%)": "2.44%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810136+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982838+00:00"
     },
     {
       "date": "10/06/2026",
@@ -830,7 +817,7 @@
       "weight (%)": "2.33%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810142+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982841+00:00"
     },
     {
       "date": "10/06/2026",
@@ -843,7 +830,7 @@
       "weight (%)": "2.33%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810148+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982845+00:00"
     },
     {
       "date": "10/06/2026",
@@ -856,7 +843,7 @@
       "weight (%)": "2.26%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810154+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982848+00:00"
     },
     {
       "date": "10/06/2026",
@@ -869,7 +856,7 @@
       "weight (%)": "2.09%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810161+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982852+00:00"
     },
     {
       "date": "10/06/2026",
@@ -882,7 +869,7 @@
       "weight (%)": "2.08%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810169+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982856+00:00"
     },
     {
       "date": "10/06/2026",
@@ -895,7 +882,7 @@
       "weight (%)": "1.92%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810177+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982860+00:00"
     },
     {
       "date": "10/06/2026",
@@ -908,7 +895,7 @@
       "weight (%)": "1.90%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810183+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982863+00:00"
     },
     {
       "date": "10/06/2026",
@@ -921,7 +908,7 @@
       "weight (%)": "1.86%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810191+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982867+00:00"
     },
     {
       "date": "10/06/2026",
@@ -934,7 +921,7 @@
       "weight (%)": "1.66%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810198+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982870+00:00"
     },
     {
       "date": "10/06/2026",
@@ -947,7 +934,7 @@
       "weight (%)": "1.53%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810205+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982874+00:00"
     },
     {
       "date": "10/06/2026",
@@ -960,7 +947,7 @@
       "weight (%)": "1.19%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810213+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982877+00:00"
     },
     {
       "date": "10/06/2026",
@@ -973,7 +960,7 @@
       "weight (%)": "1.10%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810220+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982881+00:00"
     },
     {
       "date": "10/06/2026",
@@ -986,7 +973,7 @@
       "weight (%)": "1.06%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810227+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982884+00:00"
     },
     {
       "date": "10/06/2026",
@@ -999,7 +986,7 @@
       "weight (%)": "1.03%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810234+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982888+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1012,7 +999,7 @@
       "weight (%)": "0.95%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810243+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982891+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1025,7 +1012,7 @@
       "weight (%)": "0.92%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810250+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982898+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1038,7 +1025,7 @@
       "weight (%)": "0.92%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810259+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982901+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1051,7 +1038,7 @@
       "weight (%)": "0.90%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810278+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982907+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1064,7 +1051,7 @@
       "weight (%)": "0.78%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810286+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982911+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1077,7 +1064,7 @@
       "weight (%)": "0.74%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810293+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982914+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1090,7 +1077,7 @@
       "weight (%)": "0.63%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810300+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982918+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1103,7 +1090,7 @@
       "weight (%)": "0.63%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810308+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982921+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1116,7 +1103,7 @@
       "weight (%)": "0.42%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810315+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982925+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1129,7 +1116,7 @@
       "weight (%)": "0.25%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810322+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982929+00:00"
     },
     {
       "date": "10/06/2026",
@@ -1142,7 +1129,7 @@
       "weight (%)": "0.01%",
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810332+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982933+00:00"
     },
     {
       "date": "Investors should carefully consider the investment objectives and risks as well as charges and expenses of an ARK ETF before investing. This and other information are contained in the ARK ETFs' prospectuses, which may be obtained on ark-funds.com. The prospectus should be read carefully before investing. An investment in an ARK ETF is subject to risks and you can lose money on your investment in an ARK ETF. There can be no assurance that the ARK ETFs will achieve their investment objectives. The ARK ETFs\u2019 portfolios are more volatile than broad market averages. The ARK ETFs also have specific risks, which are described in the ARK ETFs' prospectuses.Shares of the ARK ETFs may be bought or sold throughout the day at their market price on the exchange on which they are listed. The market price of an ARK ETF's shares may be at, above or below the ARK ETF\u2019s net asset value (\"NAV\") and will fluctuate with changes in the NAV as well as supply and demand in the market for the shares. The market price of ARK ETF shares may differ significantly from their NAV during periods of market volatility. Shares of the ARK ETFs may only be redeemed directly with the ARK ETFs at NAV by Authorized Participants, in very large creation units. There can be no guarantee that an active trading market for ARK ETF shares will develop or be maintained, or that their listing will continue or remain unchanged. Buying or selling ARK ETF shares on an exchange may require the payment of brokerage commissions and frequent trading may incur brokerage costs that detract significantly from investment returns. Not FDIC Insured \u2013 No Bank Guarantee \u2013 May Lose ValueAll statements made regarding companies, securities or other financial information are strictly beliefs and points of view held by ARK Investment Management LLC and/or ARK ETF Trust and are not endorsements by ARK of any company or security or recommendations by ARK to buy, sell or hold any security. Holdings are subject to change without notice.Foreside Fund Services, LLC, distributor.\u00a9 2026. ARK ETF Trust. No part of this material may be reproduced in any form, or referred to in any other publication, without written permission.",
@@ -1155,452 +1142,452 @@
       "weight (%)": null,
       "_fund": "ARKW",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.810362+00:00"
+      "_updatedAt": "2026-12-04T19:50:40.982955+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "TEMPUS AI INC-CL A",
       "ticker": "TEM",
       "cusip": "88023B103",
-      "shares": "2,361,597",
-      "market value ($)": "$149,111,234.58",
-      "weight (%)": "8.28%",
+      "shares": "2,358,566",
+      "market value ($)": "$151,207,666.26",
+      "weight (%)": "8.46%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825260+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035390+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "TWIST BIOSCIENCE CORP",
       "ticker": "TWST",
       "cusip": "90184D100",
-      "shares": "1,233,121",
-      "market value ($)": "$145,693,246.15",
-      "weight (%)": "8.09%",
+      "shares": "1,231,539",
+      "market value ($)": "$145,543,279.02",
+      "weight (%)": "8.14%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825280+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035399+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "10X GENOMICS INC-CLASS A",
       "ticker": "TXG",
       "cusip": "88025U109",
-      "shares": "2,152,236",
-      "market value ($)": "$133,696,900.32",
-      "weight (%)": "7.42%",
+      "shares": "2,149,474",
+      "market value ($)": "$128,302,103.06",
+      "weight (%)": "7.17%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825288+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035402+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "CRISPR THERAPEUTICS AG",
       "ticker": "CRSP",
       "cusip": "H17182108",
-      "shares": "2,143,430",
-      "market value ($)": "$100,612,604.20",
-      "weight (%)": "5.59%",
+      "shares": "2,140,679",
+      "market value ($)": "$101,189,896.33",
+      "weight (%)": "5.66%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825294+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035404+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "ABSCI CORP",
       "ticker": "ABSI",
       "cusip": "00091E109",
-      "shares": "9,327,243",
-      "market value ($)": "$100,454,407.11",
-      "weight (%)": "5.58%",
+      "shares": "9,315,270",
+      "market value ($)": "$98,835,014.70",
+      "weight (%)": "5.53%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825302+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035407+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "GUARDANT HEALTH INC",
       "ticker": "GH",
       "cusip": "40131M109",
-      "shares": "527,131",
-      "market value ($)": "$89,833,665.02",
-      "weight (%)": "4.99%",
+      "shares": "526,455",
+      "market value ($)": "$87,965,365.95",
+      "weight (%)": "4.92%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825309+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035410+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKG",
-      "company": "NATERA INC",
-      "ticker": "NTRA",
-      "cusip": "632307104",
-      "shares": "245,961",
-      "market value ($)": "$79,809,425.28",
-      "weight (%)": "4.43%",
-      "_fund": "ARKG",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825316+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "ILLUMINA INC",
       "ticker": "ILMN",
       "cusip": "452327109",
-      "shares": "363,923",
-      "market value ($)": "$78,436,324.19",
-      "weight (%)": "4.35%",
+      "shares": "363,456",
+      "market value ($)": "$79,120,736.64",
+      "weight (%)": "4.42%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825322+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035412+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "ELI LILLY & CO",
       "ticker": "LLY",
       "cusip": "532457108",
-      "shares": "54,304",
-      "market value ($)": "$76,598,507.20",
-      "weight (%)": "4.25%",
+      "shares": "54,235",
+      "market value ($)": "$75,438,173.25",
+      "weight (%)": "4.22%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825333+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035415+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKG",
+      "company": "NATERA INC",
+      "ticker": "NTRA",
+      "cusip": "632307104",
+      "shares": "245,646",
+      "market value ($)": "$74,867,987.88",
+      "weight (%)": "4.19%",
+      "_fund": "ARKG",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.035417+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "BEAM THERAPEUTICS INC",
       "ticker": "BEAM",
       "cusip": "07373V105",
-      "shares": "2,601,565",
-      "market value ($)": "$72,271,475.70",
-      "weight (%)": "4.01%",
+      "shares": "2,598,226",
+      "market value ($)": "$74,075,423.26",
+      "weight (%)": "4.14%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825340+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035422+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "CAREDX INC",
       "ticker": "CDNA",
       "cusip": "14167L103",
-      "shares": "715,729",
-      "market value ($)": "$62,275,580.29",
-      "weight (%)": "3.46%",
+      "shares": "714,811",
+      "market value ($)": "$60,551,639.81",
+      "weight (%)": "3.39%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825346+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035424+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "SCHRODINGER INC",
       "ticker": "SDGR",
       "cusip": "80810D103",
-      "shares": "2,107,539",
-      "market value ($)": "$60,718,198.59",
-      "weight (%)": "3.37%",
+      "shares": "2,104,834",
+      "market value ($)": "$53,673,267.00",
+      "weight (%)": "3.00%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825352+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035426+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKG",
-      "company": "VERACYTE INC",
-      "ticker": "VCYT",
-      "cusip": "92337F107",
-      "shares": "1,608,047",
-      "market value ($)": "$49,415,284.31",
-      "weight (%)": "2.74%",
-      "_fund": "ARKG",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825358+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "COMPASS PATHWAYS PLC",
       "ticker": "CMPS",
       "cusip": "20451W101",
-      "shares": "5,120,660",
-      "market value ($)": "$48,799,889.80",
-      "weight (%)": "2.71%",
+      "shares": "5,114,087",
+      "market value ($)": "$49,657,784.77",
+      "weight (%)": "2.78%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825365+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035429+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKG",
+      "company": "VERACYTE INC",
+      "ticker": "VCYT",
+      "cusip": "92337F107",
+      "shares": "1,605,983",
+      "market value ($)": "$49,223,378.95",
+      "weight (%)": "2.75%",
+      "_fund": "ARKG",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.035431+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "ADAPTIVE BIOTECHNOLOGIES",
       "ticker": "ADPT",
       "cusip": "00650F109",
-      "shares": "1,523,570",
-      "market value ($)": "$47,802,008.75",
+      "shares": "1,521,615",
+      "market value ($)": "$47,413,523.40",
       "weight (%)": "2.65%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825372+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035434+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "RECURSION PHARMACEUTICALS-A",
       "ticker": "RXRX",
       "cusip": "75629V104",
-      "shares": "13,475,177",
-      "market value ($)": "$46,354,608.88",
-      "weight (%)": "2.57%",
+      "shares": "13,457,879",
+      "market value ($)": "$46,967,997.71",
+      "weight (%)": "2.63%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825379+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035436+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "PRIME MEDICINE INC",
       "ticker": "PRME",
       "cusip": "74168J101",
-      "shares": "8,768,009",
-      "market value ($)": "$43,226,284.37",
-      "weight (%)": "2.40%",
+      "shares": "8,756,754",
+      "market value ($)": "$42,382,689.36",
+      "weight (%)": "2.37%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825385+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035439+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "NURIX THERAPEUTICS INC",
       "ticker": "NRIX",
       "cusip": "67080M103",
-      "shares": "2,420,982",
-      "market value ($)": "$36,798,926.40",
-      "weight (%)": "2.04%",
+      "shares": "2,417,875",
+      "market value ($)": "$37,138,560.00",
+      "weight (%)": "2.08%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825391+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035441+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKG",
-      "company": "ALAMAR BIOSCIENCES INC",
-      "ticker": "ALMR",
-      "cusip": "010911105",
-      "shares": "1,047,839",
-      "market value ($)": "$34,756,819.63",
-      "weight (%)": "1.93%",
-      "_fund": "ARKG",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825399+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "GENEDX HOLDINGS CORP",
       "ticker": "WGS",
       "cusip": "81663L200",
-      "shares": "533,728",
-      "market value ($)": "$33,571,491.20",
+      "shares": "533,043",
+      "market value ($)": "$33,379,152.66",
+      "weight (%)": "1.87%",
+      "_fund": "ARKG",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.035444+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKG",
+      "company": "ALAMAR BIOSCIENCES INC",
+      "ticker": "ALMR",
+      "cusip": "010911105",
+      "shares": "1,046,494",
+      "market value ($)": "$33,173,859.80",
       "weight (%)": "1.86%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825406+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035448+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "INTELLIA THERAPEUTICS INC",
       "ticker": "NTLA",
       "cusip": "45826J105",
-      "shares": "2,824,480",
-      "market value ($)": "$32,467,397.60",
-      "weight (%)": "1.80%",
+      "shares": "2,813,605",
+      "market value ($)": "$32,412,729.60",
+      "weight (%)": "1.81%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825412+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035450+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "ANTHROPIC PBC-CL A",
       "ticker": "",
       "cusip": "03703U107",
-      "shares": "256,437",
-      "market value ($)": "$28,664,527.86",
-      "weight (%)": "1.59%",
+      "shares": "256,108",
+      "market value ($)": "$30,999,312.32",
+      "weight (%)": "1.73%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825418+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035453+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKG",
-      "company": "BUTTERFLY NETWORK INC",
-      "ticker": "BFLY",
-      "cusip": "124155102",
-      "shares": "4,605,301",
-      "market value ($)": "$27,908,124.06",
-      "weight (%)": "1.55%",
-      "_fund": "ARKG",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825425+00:00"
-    },
-    {
-      "date": "12/03/2026",
-      "fund": "ARKG",
-      "company": "ARCTURUS THERAPEUTICS HOLDIN",
-      "ticker": "ARCT UQ",
-      "cusip": "03969T109",
-      "shares": "2,812,664",
-      "market value ($)": "$27,732,867.04",
-      "weight (%)": "1.54%",
-      "_fund": "ARKG",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825434+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "IAMBIC THERAPEUTICS INC",
       "ticker": "IAM",
       "cusip": "45076A101",
-      "shares": "1,516,588",
-      "market value ($)": "$27,768,726.28",
-      "weight (%)": "1.54%",
+      "shares": "1,514,642",
+      "market value ($)": "$30,626,061.24",
+      "weight (%)": "1.71%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825440+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035455+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKG",
+      "company": "BUTTERFLY NETWORK INC",
+      "ticker": "BFLY",
+      "cusip": "124155102",
+      "shares": "4,599,390",
+      "market value ($)": "$28,286,248.50",
+      "weight (%)": "1.58%",
+      "_fund": "ARKG",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.035458+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKG",
+      "company": "ARCTURUS THERAPEUTICS HOLDIN",
+      "ticker": "ARCT UQ",
+      "cusip": "03969T109",
+      "shares": "2,827,323",
+      "market value ($)": "$26,887,841.73",
+      "weight (%)": "1.50%",
+      "_fund": "ARKG",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.035460+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "IONIS PHARMACEUTICALS INC",
       "ticker": "IONS",
       "cusip": "462222100",
-      "shares": "818,468",
-      "market value ($)": "$23,882,896.24",
-      "weight (%)": "1.33%",
+      "shares": "817,418",
+      "market value ($)": "$24,653,326.88",
+      "weight (%)": "1.38%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825447+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035464+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "SCRIBE THERAPEUTICS INC",
       "ticker": "SCTX",
       "cusip": "811033109",
-      "shares": "1,395,303",
-      "market value ($)": "$22,673,673.75",
-      "weight (%)": "1.26%",
+      "shares": "1,393,512",
+      "market value ($)": "$23,466,742.08",
+      "weight (%)": "1.31%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825453+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035467+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKG",
-      "company": "KYMERA THERAPEUTICS INC",
-      "ticker": "KYMR",
-      "cusip": "501575104",
-      "shares": "110,435",
-      "market value ($)": "$19,682,830.05",
-      "weight (%)": "1.09%",
-      "_fund": "ARKG",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825460+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "PACIFIC BIOSCIENCES OF CALIF",
       "ticker": "PACB",
       "cusip": "69404D108",
-      "shares": "11,311,519",
-      "market value ($)": "$19,342,697.49",
-      "weight (%)": "1.07%",
+      "shares": "11,296,999",
+      "market value ($)": "$19,882,718.24",
+      "weight (%)": "1.11%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825468+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035469+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKG",
-      "company": "908 DEVICES INC",
-      "ticker": "MASS",
-      "cusip": "65443P102",
-      "shares": "1,839,224",
-      "market value ($)": "$19,091,145.12",
-      "weight (%)": "1.06%",
-      "_fund": "ARKG",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825475+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "GENERATE BIOMEDICINES INC",
       "ticker": "GENB",
       "cusip": "370920100",
-      "shares": "1,475,338",
-      "market value ($)": "$19,046,613.58",
+      "shares": "1,473,445",
+      "market value ($)": "$19,729,428.55",
+      "weight (%)": "1.10%",
+      "_fund": "ARKG",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.035472+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKG",
+      "company": "KYMERA THERAPEUTICS INC",
+      "ticker": "KYMR",
+      "cusip": "501575104",
+      "shares": "110,294",
+      "market value ($)": "$19,711,743.68",
+      "weight (%)": "1.10%",
+      "_fund": "ARKG",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.035475+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKG",
+      "company": "908 DEVICES INC",
+      "ticker": "MASS",
+      "cusip": "65443P102",
+      "shares": "1,836,863",
+      "market value ($)": "$19,029,900.68",
       "weight (%)": "1.06%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825482+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035478+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "CERUS CORP",
       "ticker": "CERS",
       "cusip": "157085101",
-      "shares": "7,493,008",
-      "market value ($)": "$16,709,407.84",
-      "weight (%)": "0.93%",
+      "shares": "7,483,390",
+      "market value ($)": "$16,912,461.40",
+      "weight (%)": "0.95%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825490+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035482+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "FREENOME INC",
       "ticker": "FRNM",
       "cusip": "35661P100",
-      "shares": "1,606,132",
-      "market value ($)": "$16,077,381.32",
-      "weight (%)": "0.89%",
+      "shares": "1,604,071",
+      "market value ($)": "$15,078,267.40",
+      "weight (%)": "0.84%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825496+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035485+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "QUANTUM-SI INC",
       "ticker": "QSI",
       "cusip": "74765K105",
-      "shares": "6,526,247",
-      "market value ($)": "$6,917,821.82",
-      "weight (%)": "0.38%",
+      "shares": "6,517,870",
+      "market value ($)": "$7,495,550.50",
+      "weight (%)": "0.42%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825503+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035488+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKG",
       "company": "GOLDMAN FS TRSY OBLIG INST 468",
       "ticker": "",
@@ -1610,7 +1597,7 @@
       "weight (%)": "0.17%",
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825512+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035491+00:00"
     },
     {
       "date": "Investors should carefully consider the investment objectives and risks as well as charges and expenses of an ARK ETF before investing. This and other information are contained in the ARK ETFs' prospectuses, which may be obtained on ark-funds.com. The prospectus should be read carefully before investing. An investment in an ARK ETF is subject to risks and you can lose money on your investment in an ARK ETF. There can be no assurance that the ARK ETFs will achieve their investment objectives. The ARK ETFs\u2019 portfolios are more volatile than broad market averages. The ARK ETFs also have specific risks, which are described in the ARK ETFs' prospectuses.Shares of the ARK ETFs may be bought or sold throughout the day at their market price on the exchange on which they are listed. The market price of an ARK ETF's shares may be at, above or below the ARK ETF\u2019s net asset value (\"NAV\") and will fluctuate with changes in the NAV as well as supply and demand in the market for the shares. The market price of ARK ETF shares may differ significantly from their NAV during periods of market volatility. Shares of the ARK ETFs may only be redeemed directly with the ARK ETFs at NAV by Authorized Participants, in very large creation units. There can be no guarantee that an active trading market for ARK ETF shares will develop or be maintained, or that their listing will continue or remain unchanged. Buying or selling ARK ETF shares on an exchange may require the payment of brokerage commissions and frequent trading may incur brokerage costs that detract significantly from investment returns. Not FDIC Insured \u2013 No Bank Guarantee \u2013 May Lose ValueAll statements made regarding companies, securities or other financial information are strictly beliefs and points of view held by ARK Investment Management LLC and/or ARK ETF Trust and are not endorsements by ARK of any company or security or recommendations by ARK to buy, sell or hold any security. Holdings are subject to change without notice.Foreside Fund Services, LLC, distributor.\u00a9 2026. ARK ETF Trust. No part of this material may be reproduced in any form, or referred to in any other publication, without written permission.",
@@ -1623,488 +1610,488 @@
       "weight (%)": null,
       "_fund": "ARKG",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.825542+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.035503+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "TESLA INC",
       "ticker": "TSLA",
       "cusip": "88160R101",
       "shares": "549,540",
-      "market value ($)": "$233,329,188.60",
-      "weight (%)": "14.44%",
+      "market value ($)": "$233,422,610.40",
+      "weight (%)": "14.32%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838855+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078408+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "SPACE EXPLORATION TECHN-CL A",
       "ticker": "SPCX",
       "cusip": "84615Q103",
       "shares": "1,170,810",
-      "market value ($)": "$163,761,194.70",
-      "weight (%)": "10.14%",
+      "market value ($)": "$162,438,179.40",
+      "weight (%)": "9.97%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838875+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078416+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "KRATOS DEFENSE & SECURITY",
       "ticker": "KTOS",
       "cusip": "50077B207",
       "shares": "2,453,306",
-      "market value ($)": "$76,862,076.98",
-      "weight (%)": "4.76%",
+      "market value ($)": "$78,873,787.90",
+      "weight (%)": "4.84%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838886+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078419+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "ROCKET LAB CORP",
       "ticker": "RKLB",
       "cusip": "773121108",
       "shares": "1,285,023",
-      "market value ($)": "$75,250,946.88",
-      "weight (%)": "4.66%",
+      "market value ($)": "$77,268,432.99",
+      "weight (%)": "4.74%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838893+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078424+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "NVIDIA CORP",
       "ticker": "NVDA",
       "cusip": "67066G104",
       "shares": "480,029",
-      "market value ($)": "$72,829,999.88",
-      "weight (%)": "4.51%",
+      "market value ($)": "$72,277,966.53",
+      "weight (%)": "4.44%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838899+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078426+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "ALPHABET INC-CL C",
       "ticker": "GOOG",
       "cusip": "02079K107",
       "shares": "226,826",
-      "market value ($)": "$65,437,032.74",
-      "weight (%)": "4.05%",
+      "market value ($)": "$65,266,913.24",
+      "weight (%)": "4.00%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838906+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078429+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "PALANTIR TECHNOLOGIES INC-A",
       "ticker": "PLTR",
       "cusip": "69608A108",
       "shares": "355,234",
-      "market value ($)": "$65,306,218.56",
-      "weight (%)": "4.04%",
+      "market value ($)": "$64,570,884.18",
+      "weight (%)": "3.96%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838913+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078431+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "AMAZON.COM INC",
       "ticker": "AMZN",
       "cusip": "023135106",
       "shares": "238,646",
-      "market value ($)": "$62,637,415.62",
-      "weight (%)": "3.88%",
+      "market value ($)": "$61,756,811.88",
+      "weight (%)": "3.79%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838919+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078433+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKQ",
-      "company": "L3HARRIS TECHNOLOGIES INC",
-      "ticker": "LHX",
-      "cusip": "502431109",
-      "shares": "210,786",
-      "market value ($)": "$56,166,037.56",
-      "weight (%)": "3.48%",
-      "_fund": "ARKQ",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838928+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "TERADYNE INC",
       "ticker": "TER",
       "cusip": "880770102",
       "shares": "227,339",
-      "market value ($)": "$54,788,699.00",
-      "weight (%)": "3.39%",
+      "market value ($)": "$57,953,257.88",
+      "weight (%)": "3.56%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838934+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078436+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKQ",
+      "company": "L3HARRIS TECHNOLOGIES INC",
+      "ticker": "LHX",
+      "cusip": "502431109",
+      "shares": "210,786",
+      "market value ($)": "$56,610,796.02",
+      "weight (%)": "3.47%",
+      "_fund": "ARKQ",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.078439+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "AEROVIRONMENT INC",
       "ticker": "AVAV",
       "cusip": "008073108",
       "shares": "465,397",
-      "market value ($)": "$48,266,322.87",
-      "weight (%)": "2.99%",
+      "market value ($)": "$50,570,038.02",
+      "weight (%)": "3.10%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838941+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078441+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "ARCHER AVIATION INC-A",
       "ticker": "ACHR",
       "cusip": "03945R102",
       "shares": "12,673,831",
-      "market value ($)": "$44,485,146.81",
-      "weight (%)": "2.75%",
+      "market value ($)": "$44,992,100.05",
+      "weight (%)": "2.76%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838947+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078443+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "TAIWAN SEMICONDUCTOR-SP ADR",
       "ticker": "TSM",
       "cusip": "874039100",
       "shares": "119,392",
-      "market value ($)": "$44,247,869.12",
-      "weight (%)": "2.74%",
+      "market value ($)": "$44,897,361.60",
+      "weight (%)": "2.76%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838955+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078446+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "ADVANCED MICRO DEVICES",
       "ticker": "AMD",
       "cusip": "007903107",
       "shares": "89,367",
-      "market value ($)": "$40,907,744.25",
-      "weight (%)": "2.53%",
+      "market value ($)": "$43,828,257.81",
+      "weight (%)": "2.69%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838962+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078450+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "DEERE & CO",
       "ticker": "DE",
       "cusip": "244199105",
       "shares": "62,578",
-      "market value ($)": "$40,394,724.78",
-      "weight (%)": "2.50%",
+      "market value ($)": "$41,663,806.62",
+      "weight (%)": "2.56%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838968+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078452+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKQ",
-      "company": "SYMBOTIC INC",
-      "ticker": "SYM UQ",
-      "cusip": "87151X101",
-      "shares": "848,713",
-      "market value ($)": "$36,104,251.02",
-      "weight (%)": "2.24%",
-      "_fund": "ARKQ",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838974+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "TRIMBLE INC",
       "ticker": "TRMB",
       "cusip": "896239100",
       "shares": "651,435",
-      "market value ($)": "$36,030,869.85",
-      "weight (%)": "2.23%",
+      "market value ($)": "$35,496,693.15",
+      "weight (%)": "2.18%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838980+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078455+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "INTUITIVE MACHINES INC",
       "ticker": "LUNR",
       "cusip": "46125A100",
       "shares": "3,143,803",
-      "market value ($)": "$35,430,659.81",
-      "weight (%)": "2.19%",
+      "market value ($)": "$35,336,345.72",
+      "weight (%)": "2.17%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838987+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078457+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKQ",
+      "company": "SYMBOTIC INC",
+      "ticker": "SYM UQ",
+      "cusip": "87151X101",
+      "shares": "848,713",
+      "market value ($)": "$34,449,260.67",
+      "weight (%)": "2.11%",
+      "_fund": "ARKQ",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.078460+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "ANTHROPIC PBC-CL A",
       "ticker": "",
       "cusip": "03703U107",
       "shares": "280,818",
-      "market value ($)": "$31,389,836.04",
-      "weight (%)": "1.94%",
+      "market value ($)": "$33,990,210.72",
+      "weight (%)": "2.09%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838993+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078462+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "INTUITIVE SURGICAL INC",
       "ticker": "ISRG",
       "cusip": "46120E602",
       "shares": "70,458",
-      "market value ($)": "$29,626,884.42",
-      "weight (%)": "1.83%",
+      "market value ($)": "$29,521,902.00",
+      "weight (%)": "1.81%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.838999+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078466+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "KOMATSU LTD -SPONS ADR",
       "ticker": "KMTUY",
       "cusip": "500458401",
       "shares": "763,357",
-      "market value ($)": "$29,030,466.71",
-      "weight (%)": "1.80%",
+      "market value ($)": "$29,419,778.78",
+      "weight (%)": "1.81%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839008+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078469+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "BROADCOM INC",
       "ticker": "AVGO",
       "cusip": "11135F101",
       "shares": "85,161",
-      "market value ($)": "$28,985,397.96",
-      "weight (%)": "1.79%",
+      "market value ($)": "$29,302,196.88",
+      "weight (%)": "1.80%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839014+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078471+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKQ",
-      "company": "DOORDASH INC - A",
-      "ticker": "DASH",
-      "cusip": "25809K105",
-      "shares": "144,830",
-      "market value ($)": "$25,445,182.70",
-      "weight (%)": "1.58%",
-      "_fund": "ARKQ",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839022+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "BWX TECHNOLOGIES INC",
       "ticker": "BWXT",
       "cusip": "05605H100",
       "shares": "196,973",
-      "market value ($)": "$24,954,509.37",
-      "weight (%)": "1.54%",
+      "market value ($)": "$25,994,526.81",
+      "weight (%)": "1.60%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839029+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078474+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKQ",
+      "company": "DOORDASH INC - A",
+      "ticker": "DASH",
+      "cusip": "25809K105",
+      "shares": "144,830",
+      "market value ($)": "$25,277,179.90",
+      "weight (%)": "1.55%",
+      "_fund": "ARKQ",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.078477+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "CAMECO CORP",
       "ticker": "CCJ",
       "cusip": "13321L108",
       "shares": "333,417",
-      "market value ($)": "$22,412,290.74",
+      "market value ($)": "$22,695,695.19",
       "weight (%)": "1.39%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839035+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078480+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "AURORA INNOVATION INC",
       "ticker": "AUR",
       "cusip": "051774107",
       "shares": "5,456,724",
-      "market value ($)": "$21,990,597.72",
-      "weight (%)": "1.36%",
+      "market value ($)": "$21,717,761.52",
+      "weight (%)": "1.33%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839042+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078482+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "JOBY AVIATION INC",
       "ticker": "JOBY",
       "cusip": "G65163100",
       "shares": "5,452,941",
-      "market value ($)": "$21,157,411.08",
-      "weight (%)": "1.31%",
+      "market value ($)": "$21,484,587.54",
+      "weight (%)": "1.32%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839048+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078485+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "CATERPILLAR INC",
       "ticker": "CAT",
       "cusip": "149123101",
       "shares": "31,315",
-      "market value ($)": "$18,355,600.40",
-      "weight (%)": "1.14%",
+      "market value ($)": "$18,667,184.65",
+      "weight (%)": "1.15%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839055+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078487+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKQ",
-      "company": "X-ENERGY INC",
-      "ticker": "XE",
-      "cusip": "98386P102",
-      "shares": "1,698,875",
-      "market value ($)": "$16,020,391.25",
-      "weight (%)": "0.99%",
-      "_fund": "ARKQ",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839061+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "ELBIT SYSTEMS LTD",
       "ticker": "ESLT",
       "cusip": "M3760D101",
       "shares": "21,856",
-      "market value ($)": "$15,671,407.68",
-      "weight (%)": "0.97%",
+      "market value ($)": "$16,053,669.12",
+      "weight (%)": "0.99%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839068+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078489+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
-      "company": "KODIAK AI INC",
-      "ticker": "KDK",
-      "cusip": "500081104",
-      "shares": "8,402,288",
-      "market value ($)": "$14,367,912.48",
-      "weight (%)": "0.89%",
+      "company": "X-ENERGY INC",
+      "ticker": "XE",
+      "cusip": "98386P102",
+      "shares": "1,698,875",
+      "market value ($)": "$15,952,436.25",
+      "weight (%)": "0.98%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839077+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078492+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "OKLO INC",
       "ticker": "OKLO",
       "cusip": "02156V109",
       "shares": "620,568",
-      "market value ($)": "$14,074,482.24",
+      "market value ($)": "$14,099,304.96",
       "weight (%)": "0.87%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839083+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078494+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
-      "company": "SYNOPSYS INC",
-      "ticker": "SNPS",
-      "cusip": "871607107",
-      "shares": "30,388",
-      "market value ($)": "$12,986,311.80",
-      "weight (%)": "0.80%",
+      "company": "KODIAK AI INC",
+      "ticker": "KDK",
+      "cusip": "500081104",
+      "shares": "8,402,288",
+      "market value ($)": "$13,863,775.20",
+      "weight (%)": "0.85%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839090+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078497+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKQ",
-      "company": "BAIDU INC - SPON ADR",
-      "ticker": "BIDU",
-      "cusip": "056752108",
-      "shares": "191,380",
-      "market value ($)": "$12,642,562.80",
-      "weight (%)": "0.78%",
-      "_fund": "ARKQ",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839097+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "WERIDE INC-ADR",
       "ticker": "WRD",
       "cusip": "950915108",
       "shares": "3,872,824",
-      "market value ($)": "$12,625,406.24",
-      "weight (%)": "0.78%",
+      "market value ($)": "$13,090,145.12",
+      "weight (%)": "0.80%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839103+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078499+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKQ",
+      "company": "SYNOPSYS INC",
+      "ticker": "SNPS",
+      "cusip": "871607107",
+      "shares": "30,388",
+      "market value ($)": "$12,943,768.60",
+      "weight (%)": "0.79%",
+      "_fund": "ARKQ",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.078502+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKQ",
+      "company": "BAIDU INC - SPON ADR",
+      "ticker": "BIDU",
+      "cusip": "056752108",
+      "shares": "191,380",
+      "market value ($)": "$12,543,045.20",
+      "weight (%)": "0.77%",
+      "_fund": "ARKQ",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.078504+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "PONY AI INC",
       "ticker": "PONY",
       "cusip": "732908108",
       "shares": "3,036,841",
-      "market value ($)": "$9,778,628.02",
-      "weight (%)": "0.61%",
+      "market value ($)": "$9,717,891.20",
+      "weight (%)": "0.60%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839109+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078506+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKQ",
       "company": "GOLDMAN FS TRSY OBLIG INST 468",
       "ticker": "",
       "cusip": "X9USDGSFT",
-      "shares": "1,645,039",
-      "market value ($)": "$1,645,038.74",
+      "shares": "1,645,749",
+      "market value ($)": "$1,645,749.30",
       "weight (%)": "0.10%",
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839116+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078509+00:00"
     },
     {
       "date": "Investors should carefully consider the investment objectives and risks as well as charges and expenses of an ARK ETF before investing. This and other information are contained in the ARK ETFs' prospectuses, which may be obtained on ark-funds.com. The prospectus should be read carefully before investing. An investment in an ARK ETF is subject to risks and you can lose money on your investment in an ARK ETF. There can be no assurance that the ARK ETFs will achieve their investment objectives. The ARK ETFs\u2019 portfolios are more volatile than broad market averages. The ARK ETFs also have specific risks, which are described in the ARK ETFs' prospectuses.Shares of the ARK ETFs may be bought or sold throughout the day at their market price on the exchange on which they are listed. The market price of an ARK ETF's shares may be at, above or below the ARK ETF\u2019s net asset value (\"NAV\") and will fluctuate with changes in the NAV as well as supply and demand in the market for the shares. The market price of ARK ETF shares may differ significantly from their NAV during periods of market volatility. Shares of the ARK ETFs may only be redeemed directly with the ARK ETFs at NAV by Authorized Participants, in very large creation units. There can be no guarantee that an active trading market for ARK ETF shares will develop or be maintained, or that their listing will continue or remain unchanged. Buying or selling ARK ETF shares on an exchange may require the payment of brokerage commissions and frequent trading may incur brokerage costs that detract significantly from investment returns. Not FDIC Insured \u2013 No Bank Guarantee \u2013 May Lose ValueAll statements made regarding companies, securities or other financial information are strictly beliefs and points of view held by ARK Investment Management LLC and/or ARK ETF Trust and are not endorsements by ARK of any company or security or recommendations by ARK to buy, sell or hold any security. Holdings are subject to change without notice.Foreside Fund Services, LLC, distributor.\u00a9 2026. ARK ETF Trust. No part of this material may be reproduced in any form, or referred to in any other publication, without written permission.",
@@ -2117,527 +2104,527 @@
       "weight (%)": null,
       "_fund": "ARKQ",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.839152+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.078524+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "BLOCK INC",
       "ticker": "XYZ",
       "cusip": "852234103",
       "shares": "871,541",
-      "market value ($)": "$69,557,687.21",
-      "weight (%)": "9.59%",
+      "market value ($)": "$68,084,782.92",
+      "weight (%)": "9.57%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853308+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120431+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "SHOPIFY INC - CLASS A",
       "ticker": "SHOP",
       "cusip": "82509L107",
       "shares": "447,501",
-      "market value ($)": "$63,795,742.56",
-      "weight (%)": "8.79%",
+      "market value ($)": "$63,061,840.92",
+      "weight (%)": "8.87%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853328+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120438+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "META PLATFORMS INC-CLASS A",
       "ticker": "META",
       "cusip": "30303M102",
       "shares": "61,082",
-      "market value ($)": "$39,477,296.60",
-      "weight (%)": "5.44%",
+      "market value ($)": "$38,329,565.82",
+      "weight (%)": "5.39%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853336+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120442+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKF",
-      "company": "ROBINHOOD MARKETS INC - A",
-      "ticker": "HOOD",
-      "cusip": "770700102",
-      "shares": "472,963",
-      "market value ($)": "$35,670,869.46",
-      "weight (%)": "4.92%",
-      "_fund": "ARKF",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853344+00:00"
-    },
-    {
-      "date": "12/03/2026",
-      "fund": "ARKF",
-      "company": "AMAZON.COM INC",
-      "ticker": "AMZN",
-      "cusip": "023135106",
-      "shares": "134,823",
-      "market value ($)": "$35,386,992.81",
-      "weight (%)": "4.88%",
-      "_fund": "ARKF",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853350+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "TOAST INC-CLASS A",
       "ticker": "TOST",
       "cusip": "888787108",
       "shares": "983,169",
-      "market value ($)": "$34,489,568.52",
-      "weight (%)": "4.75%",
+      "market value ($)": "$35,030,311.47",
+      "weight (%)": "4.92%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853357+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120447+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKF",
+      "company": "AMAZON.COM INC",
+      "ticker": "AMZN",
+      "cusip": "023135106",
+      "shares": "134,823",
+      "market value ($)": "$34,889,495.94",
+      "weight (%)": "4.90%",
+      "_fund": "ARKF",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.120449+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKF",
+      "company": "ROBINHOOD MARKETS INC - A",
+      "ticker": "HOOD",
+      "cusip": "770700102",
+      "shares": "472,963",
+      "market value ($)": "$34,620,891.60",
+      "weight (%)": "4.87%",
+      "_fund": "ARKF",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.120454+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "OPENAI GROUP PBC SERIES C",
       "ticker": "",
       "cusip": "PPOPENAIC",
       "shares": "31,991",
       "market value ($)": "$31,737,065.04",
-      "weight (%)": "4.37%",
+      "weight (%)": "4.46%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853364+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120457+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "CIRCLE INTERNET GROUP INC",
       "ticker": "CRCL",
       "cusip": "172573107",
-      "shares": "625,707",
-      "market value ($)": "$31,529,375.73",
-      "weight (%)": "4.34%",
+      "shares": "656,771",
+      "market value ($)": "$29,955,325.31",
+      "weight (%)": "4.21%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853370+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120459+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "PALANTIR TECHNOLOGIES INC-A",
       "ticker": "PLTR",
       "cusip": "69608A108",
-      "shares": "160,738",
-      "market value ($)": "$29,550,073.92",
-      "weight (%)": "4.07%",
+      "shares": "152,953",
+      "market value ($)": "$27,802,266.81",
+      "weight (%)": "3.91%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853377+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120462+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "COINBASE GLOBAL INC -CLASS A",
       "ticker": "COIN",
       "cusip": "19260Q107",
-      "shares": "270,616",
-      "market value ($)": "$29,253,589.60",
-      "weight (%)": "4.03%",
+      "shares": "285,228",
+      "market value ($)": "$27,775,502.64",
+      "weight (%)": "3.90%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853384+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120464+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "AIRBNB INC-CLASS A",
       "ticker": "ABNB",
       "cusip": "009066101",
       "shares": "126,304",
-      "market value ($)": "$23,280,353.28",
-      "weight (%)": "3.21%",
+      "market value ($)": "$23,010,062.72",
+      "weight (%)": "3.23%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853390+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120467+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "MERCADOLIBRE INC",
       "ticker": "MELI",
       "cusip": "58733R102",
       "shares": "15,092",
-      "market value ($)": "$23,000,811.68",
-      "weight (%)": "3.17%",
+      "market value ($)": "$22,585,027.08",
+      "weight (%)": "3.18%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853396+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120469+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "ARK BITCOIN ETF HOLDCO (ARKF)",
       "ticker": "",
       "cusip": "MM005473T",
-      "shares": "1,056,100",
-      "market value ($)": "$20,868,536.00",
-      "weight (%)": "2.88%",
+      "shares": "1,138,282",
+      "market value ($)": "$19,806,106.80",
+      "weight (%)": "2.78%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853403+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120472+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "ROBLOX CORP -CLASS A",
       "ticker": "RBLX",
       "cusip": "771049103",
       "shares": "328,372",
-      "market value ($)": "$19,035,724.84",
-      "weight (%)": "2.62%",
+      "market value ($)": "$18,750,041.20",
+      "weight (%)": "2.64%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853409+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120474+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKF",
-      "company": "SOFI TECHNOLOGIES INC",
-      "ticker": "SOFI",
-      "cusip": "83406F102",
-      "shares": "1,212,375",
-      "market value ($)": "$16,706,527.50",
-      "weight (%)": "2.30%",
-      "_fund": "ARKF",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853420+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "NVIDIA CORP",
       "ticker": "NVDA",
       "cusip": "67066G104",
       "shares": "108,530",
-      "market value ($)": "$16,466,171.60",
-      "weight (%)": "2.27%",
+      "market value ($)": "$16,341,362.10",
+      "weight (%)": "2.30%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853426+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120477+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKF",
+      "company": "SOFI TECHNOLOGIES INC",
+      "ticker": "SOFI",
+      "cusip": "83406F102",
+      "shares": "1,212,375",
+      "market value ($)": "$16,342,815.00",
+      "weight (%)": "2.30%",
+      "_fund": "ARKF",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.120482+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "SPOTIFY TECHNOLOGY SA",
       "ticker": "SPOT",
       "cusip": "L8681T102",
       "shares": "24,734",
-      "market value ($)": "$15,701,143.20",
-      "weight (%)": "2.16%",
+      "market value ($)": "$15,579,699.26",
+      "weight (%)": "2.19%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853433+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120485+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "NU HOLDINGS LTD/CAYMAN ISL-A",
       "ticker": "NU UN",
       "cusip": "G6683N103",
       "shares": "1,190,361",
-      "market value ($)": "$14,879,512.50",
-      "weight (%)": "2.05%",
+      "market value ($)": "$14,474,789.76",
+      "weight (%)": "2.03%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853440+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120487+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKF",
-      "company": "ADYEN NV",
-      "ticker": "ADYEN",
-      "cusip": "BZ1HM42",
-      "shares": "14,654",
-      "market value ($)": "$13,727,404.19",
-      "weight (%)": "1.89%",
-      "_fund": "ARKF",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853447+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "CROWDSTRIKE HOLDINGS INC - A",
       "ticker": "CRWD",
       "cusip": "22788C105",
-      "shares": "56,605",
-      "market value ($)": "$13,542,746.25",
-      "weight (%)": "1.87%",
+      "shares": "51,413",
+      "market value ($)": "$13,964,799.06",
+      "weight (%)": "1.96%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853454+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120490+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKF",
-      "company": "ADVANCED MICRO DEVICES",
-      "ticker": "AMD",
-      "cusip": "007903107",
-      "shares": "26,890",
-      "market value ($)": "$12,308,897.50",
-      "weight (%)": "1.70%",
-      "_fund": "ARKF",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853460+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "ANTHROPIC PBC-CL A",
       "ticker": "",
       "cusip": "03703U107",
       "shares": "110,611",
-      "market value ($)": "$12,364,097.58",
-      "weight (%)": "1.70%",
+      "market value ($)": "$13,388,355.44",
+      "weight (%)": "1.88%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853467+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120492+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKF",
+      "company": "ADYEN NV",
+      "ticker": "ADYEN",
+      "cusip": "BZ1HM42",
+      "shares": "14,654",
+      "market value ($)": "$13,300,642.94",
+      "weight (%)": "1.87%",
+      "_fund": "ARKF",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.120495+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKF",
+      "company": "ADVANCED MICRO DEVICES",
+      "ticker": "AMD",
+      "cusip": "007903107",
+      "shares": "26,890",
+      "market value ($)": "$13,187,662.70",
+      "weight (%)": "1.85%",
+      "_fund": "ARKF",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.120497+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "KLARNA GROUP PLC",
       "ticker": "KLAR",
       "cusip": "G5279N105",
       "shares": "830,296",
-      "market value ($)": "$12,246,866.00",
-      "weight (%)": "1.69%",
+      "market value ($)": "$12,280,077.84",
+      "weight (%)": "1.73%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853476+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120499+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "DOORDASH INC - A",
       "ticker": "DASH",
       "cusip": "25809K105",
       "shares": "68,869",
-      "market value ($)": "$12,099,594.61",
-      "weight (%)": "1.67%",
+      "market value ($)": "$12,019,706.57",
+      "weight (%)": "1.69%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853482+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120502+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "KALSHI INC.",
       "ticker": "",
       "cusip": "PPKALSHIC",
       "shares": "11,252",
       "market value ($)": "$11,998,909.34",
-      "weight (%)": "1.65%",
+      "weight (%)": "1.69%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853488+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120504+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKF",
-      "company": "BULLISH",
-      "ticker": "BLSH",
-      "cusip": "G16910120",
-      "shares": "573,250",
-      "market value ($)": "$11,407,675.00",
-      "weight (%)": "1.57%",
-      "_fund": "ARKF",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853495+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "SEA LTD-ADR",
       "ticker": "SE",
       "cusip": "81141R100",
       "shares": "156,255",
-      "market value ($)": "$10,925,349.60",
-      "weight (%)": "1.51%",
+      "market value ($)": "$10,939,412.55",
+      "weight (%)": "1.54%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853503+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120508+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKF",
-      "company": "BITMINE IMMERSION TECHNOLOGI",
-      "ticker": "BMNR",
-      "cusip": "09175A206",
-      "shares": "753,186",
-      "market value ($)": "$10,574,731.44",
-      "weight (%)": "1.46%",
-      "_fund": "ARKF",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853510+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "CLOUDFLARE INC - CLASS A",
       "ticker": "NET",
       "cusip": "18915M107",
-      "shares": "31,244",
-      "market value ($)": "$10,309,895.12",
-      "weight (%)": "1.42%",
+      "shares": "27,490",
+      "market value ($)": "$10,271,638.50",
+      "weight (%)": "1.44%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853518+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120514+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "FUTU HOLDINGS LTD-ADR",
       "ticker": "FUTU",
       "cusip": "36118L106",
       "shares": "110,135",
-      "market value ($)": "$10,227,136.10",
-      "weight (%)": "1.41%",
+      "market value ($)": "$10,181,980.75",
+      "weight (%)": "1.43%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853524+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120516+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKF",
+      "company": "BULLISH",
+      "ticker": "BLSH",
+      "cusip": "G16910120",
+      "shares": "573,250",
+      "market value ($)": "$9,963,085.00",
+      "weight (%)": "1.40%",
+      "_fund": "ARKF",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.120519+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKF",
+      "company": "BITMINE IMMERSION TECHNOLOGI",
+      "ticker": "BMNR",
+      "cusip": "09175A206",
+      "shares": "753,186",
+      "market value ($)": "$9,919,459.62",
+      "weight (%)": "1.39%",
+      "_fund": "ARKF",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.120521+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "SECURITIZE CORP",
       "ticker": "SECZ",
       "cusip": "81517B101",
       "shares": "1,209,946",
-      "market value ($)": "$8,578,517.14",
-      "weight (%)": "1.18%",
+      "market value ($)": "$7,828,350.62",
+      "weight (%)": "1.10%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853531+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120524+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "GENIUS SPORTS LTD",
       "ticker": "GENI",
       "cusip": "G3934V109",
       "shares": "1,345,036",
-      "market value ($)": "$7,680,155.56",
-      "weight (%)": "1.06%",
+      "market value ($)": "$7,357,346.92",
+      "weight (%)": "1.03%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853537+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120527+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "ALPHABET INC-CL C",
       "ticker": "GOOG",
       "cusip": "02079K107",
       "shares": "24,631",
-      "market value ($)": "$7,105,797.19",
-      "weight (%)": "0.98%",
+      "market value ($)": "$7,087,323.94",
+      "weight (%)": "1.00%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853544+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120529+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "ETORO GROUP LTD-A",
       "ticker": "ETOR",
       "cusip": "G32089107",
       "shares": "289,984",
-      "market value ($)": "$5,579,292.16",
-      "weight (%)": "0.77%",
+      "market value ($)": "$5,428,500.48",
+      "weight (%)": "0.76%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853551+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120532+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "PAYPAY CORP",
       "ticker": "PAYP",
       "cusip": "70450C101",
       "shares": "241,650",
-      "market value ($)": "$3,269,524.50",
+      "market value ($)": "$3,226,027.50",
       "weight (%)": "0.45%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853560+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120534+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "CANTON STRATEGIC HOLDINGS IN",
       "ticker": "CNTN",
       "cusip": "432705309",
       "shares": "400,013",
-      "market value ($)": "$548,017.81",
-      "weight (%)": "0.08%",
+      "market value ($)": "$494,016.06",
+      "weight (%)": "0.07%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853567+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120542+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "GOLDMAN FS TRSY OBLIG INST 468",
       "ticker": "",
       "cusip": "X9USDGSFT",
-      "shares": "598,426",
-      "market value ($)": "$598,425.50",
-      "weight (%)": "0.08%",
+      "shares": "136,413",
+      "market value ($)": "$136,413.36",
+      "weight (%)": "0.02%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853574+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120546+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "3IQ ETHER STAKING ETF",
       "ticker": "ETHQ/U",
       "cusip": "BQ84B35",
       "shares": "10,437",
-      "market value ($)": "$67,944.87",
+      "market value ($)": "$65,022.51",
       "weight (%)": "0.01%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853583+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120550+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "BRERA HOLDINGS PLC WTS",
       "ticker": "",
       "cusip": "BREADUMMY",
       "shares": "78,805",
-      "market value ($)": "$83,533.62",
+      "market value ($)": "$73,288.93",
       "weight (%)": "0.01%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853596+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120553+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKF",
       "company": "3IQ SOLANA STAKING ETF",
       "ticker": "SOLQ/U",
       "cusip": "BTRDQ40",
       "shares": "4,490",
-      "market value ($)": "$26,670.60",
+      "market value ($)": "$25,233.80",
       "weight (%)": "0.00%",
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853603+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120555+00:00"
     },
     {
       "date": "Investors should carefully consider the investment objectives and risks as well as charges and expenses of an ARK ETF before investing. This and other information are contained in the ARK ETFs' prospectuses, which may be obtained on ark-funds.com. The prospectus should be read carefully before investing. An investment in an ARK ETF is subject to risks and you can lose money on your investment in an ARK ETF. There can be no assurance that the ARK ETFs will achieve their investment objectives. The ARK ETFs\u2019 portfolios are more volatile than broad market averages. The ARK ETFs also have specific risks, which are described in the ARK ETFs' prospectuses.Shares of the ARK ETFs may be bought or sold throughout the day at their market price on the exchange on which they are listed. The market price of an ARK ETF's shares may be at, above or below the ARK ETF\u2019s net asset value (\"NAV\") and will fluctuate with changes in the NAV as well as supply and demand in the market for the shares. The market price of ARK ETF shares may differ significantly from their NAV during periods of market volatility. Shares of the ARK ETFs may only be redeemed directly with the ARK ETFs at NAV by Authorized Participants, in very large creation units. There can be no guarantee that an active trading market for ARK ETF shares will develop or be maintained, or that their listing will continue or remain unchanged. Buying or selling ARK ETF shares on an exchange may require the payment of brokerage commissions and frequent trading may incur brokerage costs that detract significantly from investment returns. Not FDIC Insured \u2013 No Bank Guarantee \u2013 May Lose ValueAll statements made regarding companies, securities or other financial information are strictly beliefs and points of view held by ARK Investment Management LLC and/or ARK ETF Trust and are not endorsements by ARK of any company or security or recommendations by ARK to buy, sell or hold any security. Holdings are subject to change without notice.Foreside Fund Services, LLC, distributor.\u00a9 2026. ARK ETF Trust. No part of this material may be reproduced in any form, or referred to in any other publication, without written permission.",
@@ -2650,426 +2637,426 @@
       "weight (%)": null,
       "_fund": "ARKF",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.853634+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.120568+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "SPACE EXPLORATION TECHN-CL A",
       "ticker": "SPCX",
       "cusip": "84615Q103",
       "shares": "505,433",
-      "market value ($)": "$70,694,913.71",
-      "weight (%)": "11.34%",
+      "market value ($)": "$70,123,774.42",
+      "weight (%)": "11.10%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867208+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157136+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "L3HARRIS TECHNOLOGIES INC",
       "ticker": "LHX",
       "cusip": "502431109",
       "shares": "183,444",
-      "market value ($)": "$48,880,488.24",
-      "weight (%)": "7.84%",
+      "market value ($)": "$49,267,555.08",
+      "weight (%)": "7.80%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867228+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157143+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "ROCKET LAB CORP",
       "ticker": "RKLB",
       "cusip": "773121108",
       "shares": "668,779",
-      "market value ($)": "$39,163,698.24",
-      "weight (%)": "6.28%",
+      "market value ($)": "$40,213,681.27",
+      "weight (%)": "6.37%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867236+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157146+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "DEERE & CO",
       "ticker": "DE",
       "cusip": "244199105",
       "shares": "58,655",
-      "market value ($)": "$37,862,389.05",
-      "weight (%)": "6.07%",
+      "market value ($)": "$39,051,912.45",
+      "weight (%)": "6.18%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867252+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157148+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "AEROVIRONMENT INC",
       "ticker": "AVAV",
       "cusip": "008073108",
       "shares": "318,845",
-      "market value ($)": "$33,067,414.95",
-      "weight (%)": "5.31%",
+      "market value ($)": "$34,645,697.70",
+      "weight (%)": "5.49%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867259+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157155+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKX",
-      "company": "AMAZON.COM INC",
-      "ticker": "AMZN",
-      "cusip": "023135106",
-      "shares": "125,205",
-      "market value ($)": "$32,862,556.35",
-      "weight (%)": "5.27%",
-      "_fund": "ARKX",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867266+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "KRATOS DEFENSE & SECURITY",
       "ticker": "KTOS",
       "cusip": "50077B207",
       "shares": "1,024,888",
-      "market value ($)": "$32,109,741.04",
-      "weight (%)": "5.15%",
+      "market value ($)": "$32,950,149.20",
+      "weight (%)": "5.22%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867275+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157158+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKX",
+      "company": "AMAZON.COM INC",
+      "ticker": "AMZN",
+      "cusip": "023135106",
+      "shares": "125,205",
+      "market value ($)": "$32,400,549.90",
+      "weight (%)": "5.13%",
+      "_fund": "ARKX",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.157160+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "TESLA INC",
       "ticker": "TSLA",
       "cusip": "88160R101",
       "shares": "65,940",
-      "market value ($)": "$27,997,464.60",
-      "weight (%)": "4.49%",
+      "market value ($)": "$28,008,674.40",
+      "weight (%)": "4.44%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867284+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157165+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "NVIDIA CORP",
       "ticker": "NVDA",
       "cusip": "67066G104",
       "shares": "170,841",
-      "market value ($)": "$25,919,996.52",
-      "weight (%)": "4.16%",
+      "market value ($)": "$25,723,529.37",
+      "weight (%)": "4.07%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867291+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157167+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "PALANTIR TECHNOLOGIES INC-A",
       "ticker": "PLTR",
       "cusip": "69608A108",
       "shares": "134,447",
-      "market value ($)": "$24,716,736.48",
-      "weight (%)": "3.97%",
+      "market value ($)": "$24,438,431.19",
+      "weight (%)": "3.87%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867298+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157170+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "ALPHABET INC-CL C",
       "ticker": "GOOG",
       "cusip": "02079K107",
       "shares": "82,470",
-      "market value ($)": "$23,791,770.30",
-      "weight (%)": "3.82%",
+      "market value ($)": "$23,729,917.80",
+      "weight (%)": "3.76%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867305+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157172+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "TRIMBLE INC",
       "ticker": "TRMB",
       "cusip": "896239100",
       "shares": "398,744",
-      "market value ($)": "$22,054,530.64",
-      "weight (%)": "3.54%",
+      "market value ($)": "$21,727,560.56",
+      "weight (%)": "3.44%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867312+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157175+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "ARCHER AVIATION INC-A",
       "ticker": "ACHR",
       "cusip": "03945R102",
       "shares": "5,807,880",
-      "market value ($)": "$20,385,658.80",
-      "weight (%)": "3.27%",
+      "market value ($)": "$20,617,974.00",
+      "weight (%)": "3.26%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867320+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157177+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "KOMATSU LTD",
       "ticker": "6301",
       "cusip": "6496584",
       "shares": "490,025",
-      "market value ($)": "$18,527,323.19",
-      "weight (%)": "2.97%",
+      "market value ($)": "$18,894,328.36",
+      "weight (%)": "2.99%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867329+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157179+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "INTUITIVE MACHINES INC",
       "ticker": "LUNR",
       "cusip": "46125A100",
       "shares": "1,595,162",
-      "market value ($)": "$17,977,475.74",
-      "weight (%)": "2.88%",
+      "market value ($)": "$17,929,620.88",
+      "weight (%)": "2.84%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867336+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157183+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "ADVANCED MICRO DEVICES",
       "ticker": "AMD",
       "cusip": "007903107",
       "shares": "34,146",
-      "market value ($)": "$15,630,331.50",
-      "weight (%)": "2.51%",
+      "market value ($)": "$16,746,222.78",
+      "weight (%)": "2.65%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867343+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157186+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "TERADYNE INC",
       "ticker": "TER",
       "cusip": "880770102",
       "shares": "55,355",
-      "market value ($)": "$13,340,555.00",
-      "weight (%)": "2.14%",
+      "market value ($)": "$14,111,096.60",
+      "weight (%)": "2.23%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867350+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157188+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "JOBY AVIATION INC",
       "ticker": "JOBY",
       "cusip": "G65163100",
       "shares": "3,169,304",
-      "market value ($)": "$12,296,899.52",
-      "weight (%)": "1.97%",
+      "market value ($)": "$12,487,057.76",
+      "weight (%)": "1.98%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867357+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157190+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKX",
-      "company": "DOORDASH INC - A",
-      "ticker": "DASH",
-      "cusip": "25809K105",
-      "shares": "68,363",
-      "market value ($)": "$12,010,695.47",
-      "weight (%)": "1.93%",
-      "_fund": "ARKX",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867366+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "THALES SA",
       "ticker": "HO",
       "cusip": "4162791",
       "shares": "44,111",
-      "market value ($)": "$11,789,834.17",
+      "market value ($)": "$12,339,308.29",
+      "weight (%)": "1.95%",
+      "_fund": "ARKX",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.157193+00:00"
+    },
+    {
+      "date": "12/04/2026",
+      "fund": "ARKX",
+      "company": "DOORDASH INC - A",
+      "ticker": "DASH",
+      "cusip": "25809K105",
+      "shares": "68,363",
+      "market value ($)": "$11,931,394.39",
       "weight (%)": "1.89%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867373+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157197+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKX",
-      "company": "BWX TECHNOLOGIES INC",
-      "ticker": "BWXT",
-      "cusip": "05605H100",
-      "shares": "74,406",
-      "market value ($)": "$9,426,496.14",
-      "weight (%)": "1.51%",
-      "_fund": "ARKX",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867380+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "ANTHROPIC PBC-CL A",
       "ticker": "",
       "cusip": "03703U107",
       "shares": "83,696",
-      "market value ($)": "$9,355,538.88",
-      "weight (%)": "1.50%",
+      "market value ($)": "$10,130,563.84",
+      "weight (%)": "1.60%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867388+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157199+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKX",
+      "company": "BWX TECHNOLOGIES INC",
+      "ticker": "BWXT",
+      "cusip": "05605H100",
+      "shares": "74,406",
+      "market value ($)": "$9,819,359.82",
+      "weight (%)": "1.55%",
+      "_fund": "ARKX",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.157202+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "TELEDYNE TECHNOLOGIES INC",
       "ticker": "TDY",
       "cusip": "879360105",
       "shares": "12,489",
-      "market value ($)": "$8,352,018.75",
-      "weight (%)": "1.34%",
+      "market value ($)": "$8,539,728.42",
+      "weight (%)": "1.35%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867396+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157204+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "ELBIT SYSTEMS LTD",
       "ticker": "ESLT",
       "cusip": "M3760D101",
       "shares": "11,216",
-      "market value ($)": "$8,042,208.48",
-      "weight (%)": "1.29%",
+      "market value ($)": "$8,238,376.32",
+      "weight (%)": "1.30%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867405+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157207+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "LOCKHEED MARTIN CORP",
       "ticker": "LMT",
       "cusip": "539830109",
       "shares": "11,944",
-      "market value ($)": "$7,245,827.60",
-      "weight (%)": "1.16%",
+      "market value ($)": "$7,384,736.32",
+      "weight (%)": "1.17%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867414+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157210+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "SYNOPSYS INC",
       "ticker": "SNPS",
       "cusip": "871607107",
       "shares": "16,772",
-      "market value ($)": "$7,167,514.20",
-      "weight (%)": "1.15%",
+      "market value ($)": "$7,144,033.40",
+      "weight (%)": "1.13%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867421+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157213+00:00"
     },
     {
-      "date": "12/03/2026",
-      "fund": "ARKX",
-      "company": "X-ENERGY INC",
-      "ticker": "XE",
-      "cusip": "98386P102",
-      "shares": "673,404",
-      "market value ($)": "$6,350,199.72",
-      "weight (%)": "1.02%",
-      "_fund": "ARKX",
-      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867428+00:00"
-    },
-    {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "TAIWAN SEMICONDUCTOR-SP ADR",
       "ticker": "TSM",
       "cusip": "874039100",
       "shares": "16,749",
-      "market value ($)": "$6,207,346.89",
+      "market value ($)": "$6,298,461.45",
       "weight (%)": "1.00%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867435+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157215+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
+      "fund": "ARKX",
+      "company": "X-ENERGY INC",
+      "ticker": "XE",
+      "cusip": "98386P102",
+      "shares": "673,404",
+      "market value ($)": "$6,323,263.56",
+      "weight (%)": "1.00%",
+      "_fund": "ARKX",
+      "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
+      "_updatedAt": "2026-12-04T19:50:41.157217+00:00"
+    },
+    {
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "AIRBUS SE",
       "ticker": "AIR",
       "cusip": "4012250",
       "shares": "28,041",
-      "market value ($)": "$6,157,446.67",
-      "weight (%)": "0.99%",
+      "market value ($)": "$6,150,578.88",
+      "weight (%)": "0.97%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867442+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157221+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "JD LOGISTICS INC",
       "ticker": "2618",
       "cusip": "BNMBPD9",
       "shares": "5,362,458",
-      "market value ($)": "$5,937,411.62",
-      "weight (%)": "0.95%",
+      "market value ($)": "$5,952,201.74",
+      "weight (%)": "0.94%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867449+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157223+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "GARMIN LTD",
       "ticker": "GRMN UN",
       "cusip": "B3Z5T14",
       "shares": "18,177",
-      "market value ($)": "$5,205,165.72",
-      "weight (%)": "0.84%",
+      "market value ($)": "$5,257,151.94",
+      "weight (%)": "0.83%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867456+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157226+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "HEICO CORP",
       "ticker": "HEI",
       "cusip": "422806109",
       "shares": "6,615",
-      "market value ($)": "$2,355,469.20",
+      "market value ($)": "$2,425,786.65",
       "weight (%)": "0.38%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867465+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157230+00:00"
     },
     {
-      "date": "12/03/2026",
+      "date": "12/04/2026",
       "fund": "ARKX",
       "company": "GOLDMAN FS TRSY OBLIG INST 468",
       "ticker": "",
@@ -3079,7 +3066,7 @@
       "weight (%)": "0.09%",
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867472+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157232+00:00"
     },
     {
       "date": "Investors should carefully consider the investment objectives and risks as well as charges and expenses of an ARK ETF before investing. This and other information are contained in the ARK ETFs' prospectuses, which may be obtained on ark-funds.com. The prospectus should be read carefully before investing. An investment in an ARK ETF is subject to risks and you can lose money on your investment in an ARK ETF. There can be no assurance that the ARK ETFs will achieve their investment objectives. The ARK ETFs\u2019 portfolios are more volatile than broad market averages. The ARK ETFs also have specific risks, which are described in the ARK ETFs' prospectuses.Shares of the ARK ETFs may be bought or sold throughout the day at their market price on the exchange on which they are listed. The market price of an ARK ETF's shares may be at, above or below the ARK ETF\u2019s net asset value (\"NAV\") and will fluctuate with changes in the NAV as well as supply and demand in the market for the shares. The market price of ARK ETF shares may differ significantly from their NAV during periods of market volatility. Shares of the ARK ETFs may only be redeemed directly with the ARK ETFs at NAV by Authorized Participants, in very large creation units. There can be no guarantee that an active trading market for ARK ETF shares will develop or be maintained, or that their listing will continue or remain unchanged. Buying or selling ARK ETF shares on an exchange may require the payment of brokerage commissions and frequent trading may incur brokerage costs that detract significantly from investment returns. Not FDIC Insured \u2013 No Bank Guarantee \u2013 May Lose ValueAll statements made regarding companies, securities or other financial information are strictly beliefs and points of view held by ARK Investment Management LLC and/or ARK ETF Trust and are not endorsements by ARK of any company or security or recommendations by ARK to buy, sell or hold any security. Holdings are subject to change without notice.Foreside Fund Services, LLC, distributor.\u00a9 2026. ARK ETF Trust. No part of this material may be reproduced in any form, or referred to in any other publication, without written permission.",
@@ -3092,7 +3079,7 @@
       "weight (%)": null,
       "_fund": "ARKX",
       "_sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "_updatedAt": "2026-12-03T13:41:49.867508+00:00"
+      "_updatedAt": "2026-12-04T19:50:41.157245+00:00"
     }
   ],
   "errors": {}
