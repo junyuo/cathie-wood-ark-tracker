@@ -1,8 +1,8 @@
 {
-  "lastSuccessfulUpdate": "2026-12-05T19:27:24.112097+00:00",
-  "latestHoldingDate": "2026-12-04",
+  "lastSuccessfulUpdate": "2026-12-08T22:34:28.341394+00:00",
+  "latestHoldingDate": "2026-12-08",
   "freshnessStatus": "fresh",
-  "dataAgeDays": 1,
+  "dataAgeDays": 0,
   "isSampleData": false,
   "funds": {
     "ARKK": {
@@ -43,5 +43,5 @@
     }
   },
   "warnings": [],
-  "updatedAt": "2026-12-05T19:27:24.113138+00:00"
+  "updatedAt": "2026-12-08T22:34:28.342711+00:00"
 }
