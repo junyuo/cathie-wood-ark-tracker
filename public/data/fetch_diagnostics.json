@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:34:27.957561+00:00",
+  "updatedAt": "2026-12-10T01:40:06.187834+00:00",
   "rowCount": 237,
   "fundsAttempted": [
     "ARKK",
@@ -17,7 +17,7 @@
       "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
       "statusCode": 200,
       "contentType": "application/octet-stream",
-      "excerpt": "date,fund,company,ticker,cusip,shares,market value ($),weight (%) 12/08/2026,ARKK,TESLA INC,TSLA,88160R101,\"1,695,170\",\"$624,025,980.40\",11.97% 12/08/2026,ARKK,SPACE EXPLORATION TECHN-CL A,SPCX,84615Q103,\"3,597,058\",\"$461,142,835.60\",8.85% 12/08/2026,ARKK,TEMPUS AI INC-CL A,TEM,88023B103,\"4,603,6",
+      "excerpt": "date,fund,company,ticker,cusip,shares,market value ($),weight (%) 12/09/2026,ARKK,TESLA INC,TSLA,88160R101,\"1,695,170\",\"$618,228,499.00\",11.71% 12/09/2026,ARKK,SPACE EXPLORATION TECHN-CL A,SPCX,84615Q103,\"3,597,058\",\"$486,052,462.25\",9.21% 12/09/2026,ARKK,TEMPUS AI INC-CL A,TEM,88023B103,\"4,603,6",
       "rowCount": 44,
       "headers": [
         "date",
@@ -57,7 +57,7 @@
       "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
       "statusCode": 200,
       "contentType": "application/octet-stream",
-      "excerpt": "date,fund,company,ticker,cusip,shares,market value ($),weight (%) 12/08/2026,ARKG,TEMPUS AI INC-CL A,TEM,88023B103,\"2,334,318\",\"$143,373,811.56\",8.34% 12/08/2026,ARKG,TWIST BIOSCIENCE CORP,TWST,90184D100,\"1,218,883\",\"$132,577,903.91\",7.71% 12/08/2026,ARKG,10X GENOMICS INC-CLASS A,TXG,88025U109,\"2",
+      "excerpt": "date,fund,company,ticker,cusip,shares,market value ($),weight (%) 12/09/2026,ARKG,TEMPUS AI INC-CL A,TEM,88023B103,\"2,334,318\",\"$145,124,550.06\",8.45% 12/09/2026,ARKG,TWIST BIOSCIENCE CORP,TWST,90184D100,\"1,218,883\",\"$139,184,249.77\",8.11% 12/09/2026,ARKG,10X GENOMICS INC-CLASS A,TXG,88025U109,\"2",
       "rowCount": 36,
       "headers": [
         "date",
@@ -77,7 +77,7 @@
       "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
       "statusCode": 200,
       "contentType": "application/octet-stream",
-      "excerpt": "date,fund,company,ticker,cusip,shares,market value ($),weight (%) 12/08/2026,ARKQ,TESLA INC,TSLA,88160R101,\"549,540\",\"$202,296,664.80\",13.45% 12/08/2026,ARKQ,SPACE EXPLORATION TECHN-CL A,SPCX,84615Q103,\"1,170,810\",\"$150,097,842.00\",9.98% 12/08/2026,ARKQ,KRATOS DEFENSE & SECURITY,KTOS,50077B207,\"2",
+      "excerpt": "date,fund,company,ticker,cusip,shares,market value ($),weight (%) 12/09/2026,ARKQ,TESLA INC,TSLA,88160R101,\"547,739\",\"$199,760,413.30\",13.19% 12/09/2026,ARKQ,SPACE EXPLORATION TECHN-CL A,SPCX,84615Q103,\"1,166,972\",\"$157,687,091.50\",10.41% 12/09/2026,ARKQ,KRATOS DEFENSE & SECURITY,KTOS,50077B207,\"",
       "rowCount": 38,
       "headers": [
         "date",
@@ -97,7 +97,7 @@
       "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
       "statusCode": 200,
       "contentType": "application/octet-stream",
-      "excerpt": "date,fund,company,ticker,cusip,shares,market value ($),weight (%) 12/08/2026,ARKF,BLOCK INC,XYZ,852234103,\"816,180\",\"$63,555,936.60\",9.63% 12/08/2026,ARKF,SHOPIFY INC - CLASS A,SHOP,82509L107,\"419,073\",\"$61,612,112.46\",9.34% 12/08/2026,ARKF,META PLATFORMS INC-CLASS A,META,30303M102,\"57,218\",\"$37,",
+      "excerpt": "date,fund,company,ticker,cusip,shares,market value ($),weight (%) 12/09/2026,ARKF,BLOCK INC,XYZ,852234103,\"808,959\",\"$62,969,368.56\",9.50% 12/09/2026,ARKF,SHOPIFY INC - CLASS A,SHOP,82509L107,\"415,365\",\"$62,657,810.25\",9.46% 12/09/2026,ARKF,META PLATFORMS INC-CLASS A,META,30303M102,\"56,714\",\"$37,",
       "rowCount": 41,
       "headers": [
         "date",
@@ -117,7 +117,7 @@
       "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
       "statusCode": 200,
       "contentType": "application/octet-stream",
-      "excerpt": "date,fund,company,ticker,cusip,shares,market value ($),weight (%) 12/08/2026,ARKX,SPACE EXPLORATION TECHN-CL A,SPCX,84615Q103,\"505,433\",\"$64,796,510.60\",10.89% 12/08/2026,ARKX,L3HARRIS TECHNOLOGIES INC,LHX,502431109,\"183,444\",\"$48,456,732.60\",8.15% 12/08/2026,ARKX,DEERE & CO,DE,244199105,\"58,655\"",
+      "excerpt": "date,fund,company,ticker,cusip,shares,market value ($),weight (%) 12/09/2026,ARKX,SPACE EXPLORATION TECHN-CL A,SPCX,84615Q103,\"505,433\",\"$68,296,634.13\",11.34% 12/09/2026,ARKX,L3HARRIS TECHNOLOGIES INC,LHX,502431109,\"173,951\",\"$45,576,901.51\",7.56% 12/09/2026,ARKX,ROCKET LAB CORP,RKLB,773121108,\"",
       "rowCount": 34,
       "headers": [
         "date",
