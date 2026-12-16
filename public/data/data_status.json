@@ -1,13 +1,13 @@
 {
-  "lastSuccessfulUpdate": "2026-12-16T05:09:52.138504+00:00",
-  "latestHoldingDate": "2026-12-15",
+  "lastSuccessfulUpdate": "2026-12-16T20:23:54.099560+00:00",
+  "latestHoldingDate": "2026-12-16",
   "freshnessStatus": "fresh",
-  "dataAgeDays": 1,
+  "dataAgeDays": 0,
   "isSampleData": false,
   "funds": {
     "ARKK": {
       "status": "success",
-      "rowCount": 39,
+      "rowCount": 40,
       "sourceUrl": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
       "error": ""
     },
@@ -43,5 +43,5 @@
     }
   },
   "warnings": [],
-  "updatedAt": "2026-12-16T05:09:52.140051+00:00"
+  "updatedAt": "2026-12-16T20:23:54.100593+00:00"
 }
